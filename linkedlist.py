@@ -21,7 +21,7 @@ class LinkedList:
         current.next = new_node
 
     def remove_node(self, data):
-        current = self.head()
+        current = self.head
 
         if current and current.data == data:
             self.head = current.next
@@ -38,4 +38,3 @@ class LinkedList:
             print(current.data + "-->",end=' ')
             current = current.next
         print()
-        
